@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f6f5f1;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efede7;
+  --border-hairline: #e4e2dc;
+  --border-strong: #d0cdc4;
+  --ink-primary: #141413;
+  --ink-secondary: #5c5a55;
+  --ink-muted: #78756e;
+  --owed-fg: #0f766e;
+  --owed-bg: #eef7f6;
+  --owe-fg: #b45309;
+  --owe-bg: #fcf4ea;
+  --danger-fg: #b91c1c;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp hairline focus rings for keyboard users */
+:focus-visible {
+  outline: 2px solid var(--ink-primary);
+  outline-offset: 2px;
+}
